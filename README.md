@@ -60,8 +60,8 @@ Passionate about building seamless digital experiences. Based in Denpasar, curre
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=st4rkxc&theme=tokyo-night&hide_border=true&custom_title=Contribution+Activity&area=true&area_color=7aa2f7&color=7dcfff&line=bb9af7&point=f7768e&bg_color=1a1b26"/>
 </div>
 
----
----
+
+
 
 
 ### 📫 Let's Connect
