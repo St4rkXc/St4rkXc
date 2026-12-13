@@ -21,11 +21,6 @@
 </div>
 
 <br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=st4rkxc&hide_border=true&custom_title=Contribution+Activity&area=true&area_color=111111&color=111111&line=666666&point=111111&bg_color=ffffff&title_color=111111" />
-</div>
-
 ---
 
 <div align="center">
