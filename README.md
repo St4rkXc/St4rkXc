@@ -12,26 +12,26 @@
 ### Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api?username=st4rkxc&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&icon_color=7aa2f7&title_color=7dcfff&text_color=a9b1d6&bg_color=1a1b26" />
-  <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=st4rkxc&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&title_color=7dcfff&text_color=a9b1d6&bg_color=1a1b26" />
+  <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api?username=st4rkxc&show_icons=true&hide_title=false&title_color=111111&text_color=333333&icon_color=111111&bg_color=ffffff&theme=default&hide_border=true&border_radius=10" />
+  <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=st4rkxc&layout=compact&title_color=111111&text_color=333333&bg_color=ffffff&theme=default&hide_border=true&border_radius=10" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=st4rkxc&theme=tokyonight&hide_border=true&border_radius=10&background=1a1b26&stroke=7aa2f7&ring=7dcfff&fire=bb9af7&currStreakLabel=7dcfff" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=st4rkxc&hide_border=true&border_radius=10&background=ffffff&stroke=e5e5e5&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=888888&dates=999999&currStreakNum=111111&sideNums=333333" />
 </div>
 
 <br />
 
-<!-- <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=st4rkxc&theme=tokyo-night&hide_border=true&custom_title=Contribution+Activity&area=true&area_color=7aa2f7&color=7dcfff&line=bb9af7&point=f7768e&bg_color=1a1b26" />
-</div> -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=st4rkxc&hide_border=true&custom_title=Contribution+Activity&area=true&area_color=111111&color=111111&line=666666&point=111111&bg_color=ffffff&title_color=111111" />
+</div>
 
 ---
 
 <div align="center">
 
-**Got a project? let's talk, [dhiyolawe@gmail.com](mailto:dhiyolawe@gmail.com)**
+**Ada project seru atau ide desain? Ayo ngobrol, [dhiyolawe@gmail.com](mailto:dhiyolawe@gmail.com)**
 
 </div>
