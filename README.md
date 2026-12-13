@@ -24,14 +24,14 @@
 
 <br />
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=st4rkxc&theme=tokyo-night&hide_border=true&custom_title=Contribution+Activity&area=true&area_color=7aa2f7&color=7dcfff&line=bb9af7&point=f7768e&bg_color=1a1b26" />
-</div>
+</div> -->
 
 ---
 
 <div align="center">
 
-**Ada project seru atau ide desain? Ayo ngobrol, [dhiyolawe@gmail.com](mailto:dhiyolawe@gmail.com)**
+**Got a project? let's talk, [dhiyolawe@gmail.com](mailto:dhiyolawe@gmail.com)**
 
 </div>
