@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/St4rkXc/St4rkXc/main/assets/header.svg" alt="Dhiyo Wikantara — Product Designer & Frontend Developer" width="100%" />
+<img src="https://raw.githubusercontent.com/St4rkXc/St4rkXc/main/assets/header.svg?v=2" alt="Dhiyo Wikantara — Product Designer & Frontend Developer" width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dhiyo_Wikantara-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhiyo-wikantara-3172672ab)
 [![Behance](https://img.shields.io/badge/Behance-dhiyolawe-0057ff?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/dhiyolawe)
