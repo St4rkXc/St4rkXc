@@ -2,11 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/St4rkXc/St4rkXc/main/assets/header.svg?v=4" alt="Dhiyo Wikantara, Product Designer & Frontend Developer" width="100%" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dhiyo_Wikantara-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhiyo-wikantara-3172672ab)
-[![Behance](https://img.shields.io/badge/Behance-dhiyolawe-0057ff?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/dhiyolawe)
-[![Instagram](https://img.shields.io/badge/Instagram-dhios.ntz-e1306c?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/dhios.ntz)
-[![Email](https://img.shields.io/badge/Email-dhiyolawe@gmail.com-d14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dhiyolawe@gmail.com)
-
 </div>
 
 <div align="center">
