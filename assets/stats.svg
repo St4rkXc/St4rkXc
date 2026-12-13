@@ -15,7 +15,7 @@
       <text x="60" y="86" font-size="12" letter-spacing="5" fill="#888888">GITHUB STATS</text>
       <text x="60" y="150" font-size="40" font-weight="800" fill="#111111">6</text>
       <text x="60" y="178" font-size="13" fill="#999999">Stars Earned</text>
-      <text x="236" y="150" font-size="40" font-weight="800" fill="#111111">193</text>
+      <text x="236" y="150" font-size="40" font-weight="800" fill="#111111">201</text>
       <text x="236" y="178" font-size="13" fill="#999999">Commits This Year</text>
       <text x="412" y="150" font-size="40" font-weight="800" fill="#111111">28</text>
       <text x="412" y="178" font-size="13" fill="#999999">Pull Requests</text>
@@ -27,12 +27,31 @@
     <line x1="60" y1="228" x2="940" y2="228" stroke="#ececec" stroke-width="1"/>
     <g class="in d2">
       <text x="60" y="282" font-size="12" letter-spacing="5" fill="#888888">MOST USED LANGUAGES</text>
-
+      <text x="60" y="330" font-size="16" font-weight="700" fill="#111111">PHP</text>
+      <text x="940" y="330" text-anchor="end" font-size="14" fill="#999999">35%</text>
+      <rect x="60" y="344" width="880" height="6" rx="3" fill="#f0f0f0"/>
+      <rect class="bar b1" x="60" y="344" width="307" height="6" rx="3" fill="#111111"/>
+      <text x="60" y="396" font-size="16" font-weight="700" fill="#111111">Vue</text>
+      <text x="940" y="396" text-anchor="end" font-size="14" fill="#999999">18%</text>
+      <rect x="60" y="410" width="880" height="6" rx="3" fill="#f0f0f0"/>
+      <rect class="bar b2" x="60" y="410" width="160" height="6" rx="3" fill="#333333"/>
+      <text x="60" y="462" font-size="16" font-weight="700" fill="#111111">TypeScript</text>
+      <text x="940" y="462" text-anchor="end" font-size="14" fill="#999999">16%</text>
+      <rect x="60" y="476" width="880" height="6" rx="3" fill="#f0f0f0"/>
+      <rect class="bar b3" x="60" y="476" width="140" height="6" rx="3" fill="#555555"/>
+      <text x="60" y="528" font-size="16" font-weight="700" fill="#111111">CSS</text>
+      <text x="940" y="528" text-anchor="end" font-size="14" fill="#999999">11%</text>
+      <rect x="60" y="542" width="880" height="6" rx="3" fill="#f0f0f0"/>
+      <rect class="bar b4" x="60" y="542" width="95" height="6" rx="3" fill="#777777"/>
+      <text x="60" y="594" font-size="16" font-weight="700" fill="#111111">Blade</text>
+      <text x="940" y="594" text-anchor="end" font-size="14" fill="#999999">9%</text>
+      <rect x="60" y="608" width="880" height="6" rx="3" fill="#f0f0f0"/>
+      <rect class="bar b5" x="60" y="608" width="80" height="6" rx="3" fill="#999999"/>
     </g>
     <line x1="60" y1="648" x2="940" y2="648" stroke="#ececec" stroke-width="1"/>
     <g class="in d3">
       <text x="60" y="702" font-size="12" letter-spacing="5" fill="#888888">CONTRIBUTION STREAK</text>
-      <text x="60" y="760" font-size="40" font-weight="800" fill="#111111">911</text>
+      <text x="60" y="760" font-size="40" font-weight="800" fill="#111111">917</text>
       <text x="60" y="788" font-size="13" fill="#999999">Total Contributions</text>
       <text x="400" y="760" font-size="40" font-weight="800" fill="#111111">23</text>
       <text x="400" y="788" font-size="13" fill="#999999">Current Streak</text>
