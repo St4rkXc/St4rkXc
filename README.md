@@ -4,7 +4,7 @@
 
 </div>
 
-<div align="center>
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/St4rkXc/St4rkXc/main/assets/stats.svg?v=1" alt="GitHub stats, most used languages and streak for Dhiyo Wikantara" width="100%" />
 
