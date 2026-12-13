@@ -1,0 +1,35 @@
+name: Update stats widget
+on:
+  schedule:
+    - cron: "0 1 * * *"  # daily 01:00 UTC = 08:00 WITA
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch live stats
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api "users/St4rkXc/repos?per_page=100" --jq '[.[].stargazers_count] | add' > stars.txt
+          gh api graphql -f query='query { user(login: "St4rkXc") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } totalPullRequestContributions totalIssueContributions commitContributionsByRepository(maxRepositories: 100) { repository { name } contributions { totalCount } } } } }' --jq '.data.user.contributionsCollection' > contrib.json
+          gh api "search/commits?q=author:St4rkXc+author-date:>=2026-01-01" --jq '.total_count' > commits.txt
+
+      - name: Build stats.svg
+        run: |
+          pip install jinja2
+          python build_stats.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg
+          git diff --staged --quiet || git commit -m "chore: refresh stats widget"
+          git push
