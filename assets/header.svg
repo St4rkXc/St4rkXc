@@ -1,13 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Dhiyo Wikantara — Product Designer and Frontend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" role="img" aria-label="Dhiyo Wikantara, Product Designer and Frontend Developer">
+  <style>
+    .in { opacity: 0; animation: rise .7s ease-out forwards; }
+    .d1 { animation-delay: .1s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .6s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    .track { animation: scroll 26s linear infinite; }
+    .track2 { animation: scroll 30s linear infinite reverse; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    text { font-family: Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  </style>
   <defs>
-    <clipPath id="frame"><rect width="1000" height="230" rx="12"/></clipPath>
+    <clipPath id="frame"><rect width="1000" height="660" rx="12"/></clipPath>
+    <mask id="fade"><rect width="1000" height="660" fill="#fff"/><rect x="0" y="0" width="70" height="660" fill="url(#l1)"/><rect x="930" y="0" width="70" height="660" fill="url(#l2)"/></mask>
+    <linearGradient id="l1"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <linearGradient id="l2"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1000" height="230" fill="#ffffff"/>
-    <rect x="60" y="58" width="34" height="3" fill="#111111"/>
-    <text x="60" y="92" font-family="Manrope, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="5" fill="#666666">PORTFOLIO — GITHUB</text>
-    <text x="56" y="148" font-family="Manrope, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1" fill="#111111">Dhiyo Wikantara</text>
-    <text x="60" y="186" font-family="Manrope, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#666666">Product Designer &amp; Frontend Developer</text>
-    <text x="940" y="186" text-anchor="end" font-family="Manrope, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#999999">Denpasar, Bali</text>
+    <rect width="1000" height="660" fill="#ffffff"/>
+
+    <!-- header -->
+    <g class="in d1">
+      <rect x="60" y="64" width="34" height="3" fill="#111111"/>
+      <text x="60" y="98" font-size="12" letter-spacing="5" fill="#888888">GITHUB PORTFOLIO</text>
+      <text x="56" y="154" font-size="48" font-weight="800" letter-spacing="-1" fill="#111111">Dhiyo Wikantara</text>
+      <text x="60" y="192" font-size="17" fill="#555555">Product Designer &amp; Frontend Developer</text>
+      <text x="940" y="192" text-anchor="end" font-size="13" fill="#999999">Denpasar, Bali</text>
+    </g>
+
+    <line x1="60" y1="240" x2="940" y2="240" stroke="#ececec" stroke-width="1"/>
+
+    <!-- about -->
+    <g class="in d2">
+      <text x="60" y="292" font-size="12" letter-spacing="5" fill="#888888">ABOUT</text>
+      <text x="60" y="330" font-size="17" fill="#333333">Hi, aku Dhiyo. Aku suka banget nyiptain interface yang clean dan enak dipake.</text>
+      <text x="60" y="358" font-size="17" fill="#333333">Product Designer &amp; Frontend Developer dari Denpasar, Bali, sekarang lagi kuliah di Telkom University.</text>
+      <text x="60" y="386" font-size="17" fill="#333333">Daily aku gambar UI di Figma terus hidupin pake Vue. Sesekali main data, robotics, dan eksperimen seru lainnya.</text>
+    </g>
+
+    <line x1="60" y1="430" x2="940" y2="430" stroke="#ececec" stroke-width="1"/>
+
+    <!-- toolkit marquee -->
+    <g class="in d3">
+      <text x="60" y="482" font-size="12" letter-spacing="5" fill="#888888">TOOLKIT</text>
+      <g mask="url(#fade)">
+        <g class="track">
+          <text x="60" y="540" font-size="22" font-weight="700" fill="#111111">Figma<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>UI/UX<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Prototyping<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Design Systems<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Photoshop<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Illustrator<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Arduino<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan></text>
+          <text x="1120" y="540" font-size="22" font-weight="700" fill="#111111">Figma<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>UI/UX<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Prototyping<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Design Systems<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Photoshop<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Illustrator<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Arduino<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan></text>
+        </g>
+        <g class="track2">
+          <text x="60" y="590" font-size="22" font-weight="700" fill="#666666">Vue<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>TypeScript<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>JavaScript<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Tailwind CSS<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>PHP<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Laravel<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Firebase<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Python<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan></text>
+          <text x="1120" y="590" font-size="22" font-weight="700" fill="#666666">Vue<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>TypeScript<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>JavaScript<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Tailwind CSS<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>PHP<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Laravel<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Firebase<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan>Python<tspan fill="#bbbbbb">&#160;&#160;&#183;&#160;&#160;</tspan></text>
+        </g>
+      </g>
+    </g>
+
+    <!-- bottom hint -->
+    <text x="60" y="636" font-size="12" fill="#bbbbbb">scroll down buat lihat stats</text>
   </g>
 </svg>
