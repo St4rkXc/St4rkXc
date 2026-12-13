@@ -31,9 +31,9 @@
     <!-- about -->
     <g class="in d2">
       <text x="60" y="292" font-size="12" letter-spacing="5" fill="#888888">ABOUT</text>
-      <text x="60" y="330" font-size="17" fill="#333333">Hi, aku Dhiyo. Aku suka banget nyiptain interface yang clean dan enak dipake.</text>
-      <text x="60" y="358" font-size="17" fill="#333333">Product Designer &amp; Frontend Developer dari Denpasar, Bali, sekarang lagi kuliah di Telkom University.</text>
-      <text x="60" y="386" font-size="17" fill="#333333">Daily aku gambar UI di Figma terus hidupin pake Vue. Sesekali main data, robotics, dan eksperimen seru lainnya.</text>
+      <text x="60" y="330" font-size="17" fill="#333333">Hi, I am Dhiyo. I love crafting clean, friendly interfaces people actually enjoy using.</text>
+      <text x="60" y="358" font-size="17" fill="#333333">Product Designer &amp; Frontend Developer from Denpasar, Bali, currently studying at Telkom University.</text>
+      <text x="60" y="386" font-size="17" fill="#333333">Daily I design UI in Figma and bring it to life with Vue. Sometimes data, robotics, and other fun experiments.</text>
     </g>
 
     <line x1="60" y1="430" x2="940" y2="430" stroke="#ececec" stroke-width="1"/>
@@ -54,6 +54,6 @@
     </g>
 
     <!-- bottom hint -->
-    <text x="60" y="636" font-size="12" fill="#bbbbbb">scroll down buat lihat stats</text>
+    <text x="60" y="636" font-size="12" fill="#bbbbbb">scroll down for stats</text>
   </g>
 </svg>
