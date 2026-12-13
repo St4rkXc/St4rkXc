@@ -9,8 +9,6 @@
 
 </div>
 
-### Stats
-
 <div align="center">
   <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api?username=st4rkxc&show_icons=true&hide_title=false&title_color=111111&text_color=333333&icon_color=111111&bg_color=ffffff&theme=default&hide_border=true&border_radius=10" />
   <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=st4rkxc&layout=compact&title_color=111111&text_color=333333&bg_color=ffffff&theme=default&hide_border=true&border_radius=10" />
@@ -32,6 +30,6 @@
 
 <div align="center">
 
-**Ada project seru atau ide desain? Ayo ngobrol, [dhiyolawe@gmail.com](mailto:dhiyolawe@gmail.com)**
+**Got a project? let's talk [hello@dhiyowikantara](mailto:hello@dhiyowikantara)**
 
 </div>
