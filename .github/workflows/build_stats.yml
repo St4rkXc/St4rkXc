@@ -20,7 +20,9 @@ jobs:
           gh api "users/St4rkXc/repos?per_page=100" --jq '[.[].stargazers_count] | add' > stars.txt
           gh api graphql -f query='query { user(login: "St4rkXc") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } totalPullRequestContributions totalIssueContributions commitContributionsByRepository(maxRepositories: 100) { repository { name } contributions { totalCount } } } } }' --jq '.data.user.contributionsCollection' > contrib.json
           gh api "search/commits?q=author:St4rkXc+author-date:>=2026-01-01" --jq '.total_count' > commits.txt
-          gh api "users/St4rkXc/repos?per_page=100" --jq '[.[].language] | map(select(. != null))' > langs.json
+          gh api "users/St4rkXc/repos?per_page=100" --jq '.[].name' | while read -r repo; do
+            gh api "repos/St4rkXc/$repo/languages" || echo '{}'
+          done | jq -s 'map(to_entries[]) | group_by(.key) | map({(.[0].key): (map(.value) | add)}) | add // {}' > langs.json
 
       - name: Build stats.svg
         run: |
