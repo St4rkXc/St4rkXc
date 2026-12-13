@@ -47,14 +47,9 @@ for d in active:
     longest = max(longest, run)
     prev = d
 
-# languages from GitHub language API across own repos
-LANGS = json.loads(subprocess.run(
-    ["gh", "api", "users/St4rkXc/repos?per_page=100", "--jq",
-     '[.[].language] | map(select(. != null))'],
-    capture_output=True, text=True).stdout or "[]")
-
-# fallback: reuse cached percentages if API call fails
+# languages: fetched in workflow step (needs GH_TOKEN), written to langs.json
 import collections
+LANGS = json.loads(Path("langs.json").read_text()) if Path("langs.json").exists() else []
 counts = collections.Counter(LANGS)
 total = sum(counts.values()) or 1
 top5 = counts.most_common(5)
