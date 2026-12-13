@@ -49,13 +49,9 @@ for d in active:
 
 # languages: fetched in workflow step (needs GH_TOKEN), written to langs.json
 import collections
-LANGS = json.loads(Path("langs.json").read_text()) if Path("langs.json").exists() else []
-counts = collections.Counter(LANGS)
-total = sum(counts.values()) or 1
-top5 = counts.most_common(5)
-PERCENTS = {n: round(v / total * 100, 2) for n, v in top5}
-# blend in existing snapshot for repos without primary language? keep simple: top5 by bytes
-# Use languages endpoint per repo for accuracy is heavy; use primary-language distribution.
+LANGS = json.loads(Path("langs.json").read_text()) if Path("langs.json").exists() else {}
+total = sum(LANGS.values()) or 1
+top5 = sorted(LANGS.items(), key=lambda kv: -kv[1])[:5]
 
 NAME_SHADES = ["#111111", "#333333", "#555555", "#777777", "#999999"]
 LABELS = {
@@ -74,8 +70,9 @@ def fmt(n):
 
 rows = []
 y = 330
-for i, (name, pct) in enumerate(top5):
+for i, (name, nbytes) in enumerate(top5):
     shade = NAME_SHADES[i]
+    pct = nbytes / total * 100
     w = round(pct / 100 * 880)
     rows.append(f'''      <text x="60" y="{y}" font-size="16" font-weight="700" fill="#111111">{name}</text>
       <text x="940" y="{y}" text-anchor="end" font-size="14" fill="#999999">{pct:.0f}%</text>
