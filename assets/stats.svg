@@ -10,66 +10,53 @@
   </style>
   <defs><clipPath id="frame"><rect width="1000" height="810" rx="12"/></clipPath></defs>
   <g clip-path="url(#frame)">
-    <rect width="1000" height="620" fill="#ffffff"/>
-
-    <!-- github stats -->
+    <rect width="1000" height="810" fill="#ffffff"/>
     <g class="in d1">
       <text x="60" y="86" font-size="12" letter-spacing="5" fill="#888888">GITHUB STATS</text>
       <text x="60" y="150" font-size="40" font-weight="800" fill="#111111">6</text>
       <text x="60" y="178" font-size="13" fill="#999999">Stars Earned</text>
-      <text x="236" y="150" font-size="40" font-weight="800" fill="#111111">201</text>
+      <text x="236" y="150" font-size="40" font-weight="800" fill="#111111">587</text>
       <text x="236" y="178" font-size="13" fill="#999999">Commits This Year</text>
-      <text x="462" y="150" font-size="40" font-weight="800" fill="#111111">29</text>
-      <text x="462" y="178" font-size="13" fill="#999999">Pull Requests</text>
-      <text x="638" y="150" font-size="40" font-weight="800" fill="#111111">116</text>
-      <text x="638" y="178" font-size="13" fill="#999999">Issues</text>
-      <text x="814" y="150" font-size="40" font-weight="800" fill="#111111">12</text>
-      <text x="814" y="178" font-size="13" fill="#999999">Repos Contributed</text>
+      <text x="412" y="150" font-size="40" font-weight="800" fill="#111111">28</text>
+      <text x="412" y="178" font-size="13" fill="#999999">Pull Requests</text>
+      <text x="588" y="150" font-size="40" font-weight="800" fill="#111111">62</text>
+      <text x="588" y="178" font-size="13" fill="#999999">Issues</text>
+      <text x="764" y="150" font-size="40" font-weight="800" fill="#111111">7</text>
+      <text x="764" y="178" font-size="13" fill="#999999">Repos Contributed</text>
     </g>
-
     <line x1="60" y1="228" x2="940" y2="228" stroke="#ececec" stroke-width="1"/>
-
-    <!-- languages -->
     <g class="in d2">
       <text x="60" y="282" font-size="12" letter-spacing="5" fill="#888888">MOST USED LANGUAGES</text>
-
-      <text x="60" y="330" font-size="16" font-weight="700" fill="#111111">PHP</text>
-      <text x="940" y="330" text-anchor="end" font-size="14" fill="#999999">38%</text>
+      <text x="60" y="330" font-size="16" font-weight="700" fill="#111111">Vue</text>
+      <text x="940" y="330" text-anchor="end" font-size="14" fill="#999999">7%</text>
       <rect x="60" y="344" width="880" height="6" rx="3" fill="#f0f0f0"/>
-      <rect class="bar b1" x="60" y="344" width="337" height="6" rx="3" fill="#111111"/>
-
-      <text x="60" y="396" font-size="16" font-weight="700" fill="#111111">Vue</text>
-      <text x="940" y="396" text-anchor="end" font-size="14" fill="#999999">21%</text>
+      <rect class="bar b1" x="60" y="344" width="62" height="6" rx="3" fill="#111111"/>
+      <text x="60" y="396" font-size="16" font-weight="700" fill="#111111">PHP</text>
+      <text x="940" y="396" text-anchor="end" font-size="14" fill="#999999">5%</text>
       <rect x="60" y="410" width="880" height="6" rx="3" fill="#f0f0f0"/>
-      <rect class="bar b2" x="60" y="410" width="189" height="6" rx="3" fill="#333333"/>
-
-      <text x="60" y="462" font-size="16" font-weight="700" fill="#111111">TypeScript</text>
-      <text x="940" y="462" text-anchor="end" font-size="14" fill="#999999">19%</text>
+      <rect class="bar b2" x="60" y="410" width="44" height="6" rx="3" fill="#333333"/>
+      <text x="60" y="462" font-size="16" font-weight="700" fill="#111111">CSS</text>
+      <text x="940" y="462" text-anchor="end" font-size="14" fill="#999999">4%</text>
       <rect x="60" y="476" width="880" height="6" rx="3" fill="#f0f0f0"/>
-      <rect class="bar b3" x="60" y="476" width="166" height="6" rx="3" fill="#555555"/>
-
-      <text x="60" y="528" font-size="16" font-weight="700" fill="#111111">CSS</text>
-      <text x="940" y="528" text-anchor="end" font-size="14" fill="#999999">13%</text>
+      <rect class="bar b3" x="60" y="476" width="35" height="6" rx="3" fill="#555555"/>
+      <text x="60" y="528" font-size="16" font-weight="700" fill="#111111">JavaScript</text>
+      <text x="940" y="528" text-anchor="end" font-size="14" fill="#999999">3%</text>
       <rect x="60" y="542" width="880" height="6" rx="3" fill="#f0f0f0"/>
-      <rect class="bar b4" x="60" y="542" width="111" height="6" rx="3" fill="#777777"/>
-
-      <text x="60" y="594" font-size="16" font-weight="700" fill="#111111">Blade</text>
-      <text x="940" y="594" text-anchor="end" font-size="14" fill="#999999">9%</text>
+      <rect class="bar b4" x="60" y="542" width="26" height="6" rx="3" fill="#777777"/>
+      <text x="60" y="594" font-size="16" font-weight="700" fill="#111111">HTML</text>
+      <text x="940" y="594" text-anchor="end" font-size="14" fill="#999999">3%</text>
       <rect x="60" y="608" width="880" height="6" rx="3" fill="#f0f0f0"/>
-      <rect class="bar b5" x="60" y="608" width="76" height="6" rx="3" fill="#999999"/>
+      <rect class="bar b5" x="60" y="608" width="26" height="6" rx="3" fill="#999999"/>
     </g>
-
     <line x1="60" y1="648" x2="940" y2="648" stroke="#ececec" stroke-width="1"/>
-
-    <!-- streak -->
     <g class="in d3">
       <text x="60" y="702" font-size="12" letter-spacing="5" fill="#888888">CONTRIBUTION STREAK</text>
-      <text x="60" y="760" font-size="40" font-weight="800" fill="#111111">1,797</text>
+      <text x="60" y="760" font-size="40" font-weight="800" fill="#111111">908</text>
       <text x="60" y="788" font-size="13" fill="#999999">Total Contributions</text>
       <text x="400" y="760" font-size="40" font-weight="800" fill="#111111">23</text>
       <text x="400" y="788" font-size="13" fill="#999999">Current Streak</text>
-      <text x="700" y="760" font-size="40" font-weight="800" fill="#111111">45</text>
-      <text x="700" y="788" font-size="13" fill="#999999">Longest Streak</text>
+      <text x="740" y="760" font-size="40" font-weight="800" fill="#111111">23</text>
+      <text x="740" y="788" font-size="13" fill="#999999">Longest Streak</text>
     </g>
   </g>
 </svg>
